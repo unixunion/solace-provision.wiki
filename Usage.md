@@ -9,7 +9,11 @@
 
 #### Provision / Update
 
-    solace-provision --config examples/config.yaml vpn --file examples/vpn.yaml [--update] [--shutdown] [--no-shutdown]
+    solace-provision --config examples/config.yaml \
+                     vpn --file examples/vpn.yaml \
+                     [--update] \
+                     [--shutdown] \
+                     [--no-shutdown]
 
 #### Shutdown
 
