@@ -2,7 +2,10 @@
 
 #### Fetch [and Write to output dir]:
 
-    solace-provision --config examples/config.yaml [--output ./out_dir] [--count 10] vpn --fetch --message-vpn "*"    
+    solace-provision --config examples/config.yaml \
+                    [--output ./out_dir] \
+                    [--count 10] \
+                    vpn --fetch --message-vpn "*"    
 
 #### Provision / Update
 
